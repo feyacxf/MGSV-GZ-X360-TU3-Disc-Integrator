@@ -7,7 +7,7 @@ Used to integrate Title Update 3 (TU3 / Ver. 1.11) directly into the Xbox 360 re
 ## Prerequisites (Base Files)
 * **Retail ISO (Redump):** `Metal Gear Solid V - Ground Zeroes (USA, Europe) (En,Ja,Fr,De,Es,It,Pt,Ru)`
 * **Title Update 3 (TU3):** `Metal Gear Solid V - Ground Zeroes (Europe, USA) (En) (v3) (085097D1) (Title Update)`
-* **Tools:** `extract-xiso`, `XexTool` (v6.3+), and any Xbox 360 LIVE/PIRS container extractor (e.g., Horizon, Velocity, or wxPirs)
+* **Tools:** [extract-xiso](https://github.com/XboxDev/extract-xiso), [XexTool](http://web.archive.org/web/20240303152711/http://xorloser.com/blog/?p=395) (v6.3+), and any Xbox 360 LIVE/PIRS container extractor (e.g., [Velocity](https://github.com/hetelek/Velocity), or [wxPirs](http://gael360.free.fr/wxPirs.php))
 
 ---
 
